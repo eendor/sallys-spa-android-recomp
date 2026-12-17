@@ -1,0 +1,7 @@
+*.apk
+*.jar
+*.jks
+*.keystore
+*.idsig
+work/
+releases/
